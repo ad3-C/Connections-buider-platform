@@ -1,0 +1,1453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serenity • Free Domain + Elite Network Builder | CEO & Ultra-HNI Connections</title>
+<meta name="description" content="Free lifetime custom domain setup, LinkedIn/Facebook page automation, 20+ elite networking platforms for CEOs and Ultra-HNIs. Automated connections, offline strategies, message templates.">
+<meta name="theme-color" content="#d4af37">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Georgia',serif;background:#0a0a0a;color:#fff;overflow-x:hidden;line-height:1.6}
+
+.hero{position:relative;min-height:70vh;background:linear-gradient(180deg,#1a2a4a 0%,#4a6fa5 30%,#c9a961 70%,#d4af37 100%);overflow:hidden;display:flex;align-items:center;justify-content:center;flex-direction:column;padding:50px 20px}
+.clouds{position:absolute;top:0;left:0;width:100%;height:100%;background-image:radial-gradient(ellipse 200px 80px at 20% 30%,rgba(255,255,255,0.3),transparent),radial-gradient(ellipse 300px 100px at 60% 20%,rgba(255,255,255,0.25),transparent);animation:cloudMove 60s linear infinite}
+@keyframes cloudMove{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+.sun{position:absolute;top:10%;left:50%;transform:translateX(-50%);width:140px;height:140px;background:radial-gradient(circle,#fff8dc 0%,#ffd700 40%,#d4af37 70%,transparent 100%);border-radius:50%;box-shadow:0 0 100px rgba(255,215,0,0.6);animation:sunGlow 4s ease-in-out infinite}
+@keyframes sunGlow{0%,100%{box-shadow:0 0 100px rgba(255,215,0,0.6)}50%{box-shadow:0 0 150px rgba(255,215,0,0.8)}}
+.hero-content{position:relative;z-index:10;text-align:center;animation:heroFade 2s ease-out}
+@keyframes heroFade{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+.hero-brand{font-size:12px;letter-spacing:10px;color:#d4af37;text-transform:uppercase;margin-bottom:20px}
+.hero-title{font-size:clamp(32px,5vw,70px);font-weight:200;letter-spacing:3px;line-height:1.1;margin-bottom:20px;background:linear-gradient(180deg,#fff 0%,#f4e5b0 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-subtitle{font-size:clamp(13px,1.8vw,17px);font-style:italic;letter-spacing:2px;opacity:0.95;max-width:850px;margin:0 auto 30px;line-height:1.7}
+.hero-badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.hero-badge{padding:8px 16px;background:rgba(0,0,0,0.3);border:1px solid rgba(212,175,55,0.5);border-radius:25px;font-size:10px;letter-spacing:2px;color:#f4e5b0;backdrop-filter:blur(10px)}
+
+.main-nav{position:sticky;top:0;z-index:100;background:rgba(10,10,10,0.95);backdrop-filter:blur(20px);padding:12px 30px;border-bottom:1px solid rgba(212,175,55,0.2);overflow-x:auto}
+.nav-tabs{display:flex;gap:6px;min-width:max-content}
+.nav-tab{padding:9px 15px;background:transparent;color:#f4e5b0;border-radius:25px;cursor:pointer;transition:all 0.3s;font-size:0.78rem;font-weight:500;border:1px solid rgba(212,175,55,0.2);white-space:nowrap;font-family:inherit}
+.nav-tab:hover{background:rgba(212,175,55,0.1);border-color:#d4af37}
+.nav-tab.active{background:#d4af37;color:#0a0a0a;font-weight:600}
+
+.section{padding:80px 30px;position:relative}
+.section-header{text-align:center;margin-bottom:50px}
+.section-label{font-size:11px;letter-spacing:8px;color:#d4af37;text-transform:uppercase;margin-bottom:12px}
+.section-title{font-size:clamp(26px,3.5vw,44px);font-weight:200;letter-spacing:2px;background:linear-gradient(180deg,#fff 0%,#d4af37 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:15px}
+.section-subtitle{font-size:14px;font-style:italic;opacity:0.7;max-width:750px;margin:0 auto;line-height:1.7}
+
+.tab-content{display:none;animation:fadeIn 0.5s}
+.tab-content.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+
+/* Domain Setup Cards */
+.domain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;max-width:1400px;margin:0 auto}
+.domain-card{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:15px;padding:25px;transition:all 0.4s;position:relative;overflow:hidden}
+.domain-card:hover{border-color:#d4af37;transform:translateY(-5px);box-shadow:0 15px 40px rgba(212,175,55,0.15)}
+.domain-card.free{border-left:4px solid #28a745}
+.domain-card.freemium{border-left:4px solid #ffc107}
+.domain-card.premium{border-left:4px solid #d4af37}
+.domain-badge{position:absolute;top:15px;right:15px;padding:3px 10px;font-size:8px;letter-spacing:2px;text-transform:uppercase;border-radius:10px;font-weight:700}
+.domain-badge.free{background:#28a745;color:#fff}
+.domain-badge.freemium{background:#ffc107;color:#0a0a0a}
+.domain-badge.premium{background:#d4af37;color:#0a0a0a}
+.domain-icon{font-size:38px;margin-bottom:12px}
+.domain-name{font-size:18px;font-weight:300;color:#d4af37;margin-bottom:8px;letter-spacing:1px}
+.domain-cost{font-size:12px;opacity:0.7;margin-bottom:12px;letter-spacing:1px}
+.domain-features{list-style:none;margin-bottom:15px}
+.domain-features li{padding:6px 0;font-size:12px;border-bottom:1px solid rgba(212,175,55,0.1);display:flex;align-items:center;gap:8px}
+.domain-features li::before{content:'✓';color:#28a745;font-weight:bold}
+.domain-features li:last-child{border-bottom:none}
+.domain-btn{padding:10px 20px;background:transparent;border:1px solid rgba(212,175,55,0.4);color:#d4af37;font-size:10px;letter-spacing:2px;text-transform:uppercase;border-radius:20px;cursor:pointer;transition:all 0.3s;font-family:inherit;font-weight:600;text-decoration:none;display:inline-block}
+.domain-btn:hover{background:#d4af37;color:#0a0a0a}
+
+/* Elite Platform Cards */
+.elite-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;max-width:1400px;margin:0 auto}
+.elite-card{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:12px;padding:22px;transition:all 0.4s;position:relative}
+.elite-card:hover{border-color:#d4af37;transform:translateY(-3px);box-shadow:0 10px 30px rgba(212,175,55,0.1)}
+.elite-card.tier-ultra{border-left:4px solid #d4af37}
+.elite-card.tier-exec{border-left:4px solid #c9a961}
+.elite-card.tier-pro{border-left:4px solid #4facfe}
+.elite-card.tier-network{border-left:4px solid #28a745}
+.elite-header{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.elite-icon{font-size:32px}
+.elite-info{flex:1}
+.elite-name{font-size:15px;font-weight:300;color:#d4af37;letter-spacing:1px}
+.elite-tier{font-size:9px;letter-spacing:2px;text-transform:uppercase;opacity:0.7;margin-top:2px}
+.elite-desc{font-size:12px;line-height:1.6;opacity:0.85;margin-bottom:12px;font-style:italic}
+.elite-meta{display:flex;justify-content:space-between;font-size:10px;padding:10px 0;border-top:1px solid rgba(212,175,55,0.15);margin-bottom:12px}
+.elite-meta-item{text-align:center}
+.elite-meta-value{color:#d4af37;font-weight:600;font-size:12px}
+.elite-meta-label{opacity:0.6;letter-spacing:1px;text-transform:uppercase;font-size:8px}
+.elite-actions{display:flex;gap:6px;flex-wrap:wrap}
+.elite-btn{padding:6px 12px;background:transparent;border:1px solid rgba(212,175,55,0.3);color:#d4af37;font-size:9px;letter-spacing:1px;text-transform:uppercase;border-radius:12px;cursor:pointer;transition:all 0.3s;font-family:inherit;text-decoration:none}
+.elite-btn:hover{background:#d4af37;color:#0a0a0a}
+
+/* Automation Steps */
+.automation-container{max-width:1200px;margin:0 auto}
+.automation-step{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:12px;padding:25px;margin-bottom:15px;position:relative;transition:all 0.3s}
+.automation-step:hover{border-color:#d4af37;background:rgba(212,175,55,0.03)}
+.step-header{display:flex;align-items:center;gap:15px;margin-bottom:15px}
+.step-number{width:50px;height:50px;background:linear-gradient(135deg,#d4af37,#b8941f);color:#0a0a0a;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:700;flex-shrink:0}
+.step-info{flex:1}
+.step-title{font-size:18px;font-weight:300;color:#d4af37;letter-spacing:1px;margin-bottom:4px}
+.step-subtitle{font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:0.7}
+.step-content{margin-left:65px}
+.step-desc{font-size:13px;line-height:1.7;opacity:0.85;margin-bottom:15px}
+.step-tools{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.step-tool{padding:5px 12px;background:rgba(212,175,55,0.1);border:1px solid rgba(212,175,55,0.2);border-radius:15px;font-size:10px;letter-spacing:1px;color:#f4e5b0}
+.step-code{background:rgba(0,0,0,0.4);border:1px solid rgba(212,175,55,0.15);border-radius:8px;padding:12px;font-family:'Courier New',monospace;font-size:11px;color:#f4e5b0;margin-bottom:12px;overflow-x:auto;white-space:pre-wrap}
+.step-actions{display:flex;gap:8px;flex-wrap:wrap}
+
+/* Message Templates */
+.message-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:18px;max-width:1400px;margin:0 auto}
+.message-card{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:12px;padding:22px;transition:all 0.3s}
+.message-card:hover{border-color:#d4af37;transform:translateY(-3px)}
+.message-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid rgba(212,175,55,0.15)}
+.message-title{font-size:14px;color:#d4af37;font-weight:300;letter-spacing:1px}
+.message-platform{font-size:9px;letter-spacing:2px;text-transform:uppercase;padding:3px 10px;background:rgba(212,175,55,0.15);color:#f4e5b0;border-radius:10px}
+.message-body{background:rgba(0,0,0,0.4);border:1px solid rgba(212,175,55,0.15);border-radius:8px;padding:15px;font-size:12px;line-height:1.7;color:#f4e5b0;margin-bottom:12px;white-space:pre-wrap;font-family:'Courier New',monospace;max-height:200px;overflow-y:auto}
+.message-actions{display:flex;gap:6px}
+
+/* Offline Networking */
+.offline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;max-width:1400px;margin:0 auto}
+.offline-card{background:rgba(255,255,255,0.02);border:1px solid rgba(212,175,55,0.2);border-radius:12px;padding:22px;transition:all 0.3s}
+.offline-card:hover{border-color:#d4af37;transform:translateY(-3px)}
+.offline-icon{font-size:36px;margin-bottom:10px}
+.offline-title{font-size:16px;color:#d4af37;font-weight:300;letter-spacing:1px;margin-bottom:8px}
+.offline-desc{font-size:12px;line-height:1.7;opacity:0.85;margin-bottom:12px;font-style:italic}
+.offline-details{font-size:11px;opacity:0.7;padding:10px;background:rgba(0,0,0,0.3);border-radius:8px;margin-bottom:12px}
+.offline-details strong{color:#d4af37}
+
+/* Action Buttons */
+.action-btn{padding:9px 16px;background:transparent;border:1px solid rgba(212,175,55,0.4);color:#d4af37;font-size:10px;letter-spacing:2px;text-transform:uppercase;border-radius:20px;cursor:pointer;transition:all 0.3s;font-family:inherit;font-weight:600}
+.action-btn:hover{background:#d4af37;color:#0a0a0a}
+.action-btn.primary{background:#d4af37;color:#0a0a0a}
+.action-btn.primary:hover{background:#f4e5b0}
+.action-btn.success{border-color:rgba(40,167,69,0.4);color:#28a745}
+.action-btn.success:hover{background:#28a745;color:#fff}
+
+/* Toast */
+.toast-container{position:fixed;top:20px;right:20px;z-index:9999;display:flex;flex-direction:column;gap:8px}
+.toast{background:#1a1a1a;padding:14px 18px;border-radius:10px;border-left:4px solid #d4af37;box-shadow:0 10px 40px rgba(0,0,0,0.5);min-width:280px;max-width:380px;animation:slideIn 0.4s ease-out;display:flex;align-items:center;gap:10px;color:#fff}
+.toast.success{border-left-color:#28a745}
+.toast.info{border-left-color:#4facfe}
+.toast-icon{font-size:22px}
+.toast-content{flex:1}
+.toast-title{color:#d4af37;font-weight:600;font-size:13px;margin-bottom:2px;letter-spacing:1px}
+.toast-message{color:#f4e5b0;font-size:11px;opacity:0.9}
+.toast-close{background:none;border:none;color:#fff;cursor:pointer;font-size:16px;opacity:0.6}
+@keyframes slideIn{from{transform:translateX(400px);opacity:0}to{transform:translateX(0);opacity:1}}
+
+footer{padding:50px 30px 30px;background:#000;text-align:center;border-top:1px solid rgba(212,175,55,0.2)}
+.footer-brand{font-size:13px;letter-spacing:8px;color:#d4af37;text-transform:uppercase;margin-bottom:12px}
+.footer-tagline{font-size:13px;font-style:italic;opacity:0.6;margin-bottom:25px;letter-spacing:1px}
+.footer-copy{font-size:10px;letter-spacing:2px;opacity:0.4;text-transform:uppercase}
+
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.8s ease,transform 0.8s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:768px){
+  .section{padding:50px 18px}
+  .main-nav{padding:10px 15px}
+  .domain-grid,.elite-grid,.message-grid,.offline-grid{grid-template-columns:1fr}
+  .step-content{margin-left:0}
+}
+</style>
+</head>
+<body>
+
+<div class="toast-container" id="toastContainer"></div>
+
+<section class="hero">
+  <div class="clouds"></div>
+  <div class="sun"></div>
+  <div class="hero-content">
+    <div class="hero-brand">Serenity • Elite Network Builder</div>
+    <h1 class="hero-title">Free Domain.<br>Elite Network.<br>Automated Connections.</h1>
+    <p class="hero-subtitle">Setup free lifetime custom domain. Create LinkedIn & Facebook pages automatically. Connect with CEOs and Ultra-HNIs across 20+ elite platforms. Offline + Online strategies. All automated.</p>
+    <div class="hero-badges">
+      <div class="hero-badge">🌐 FREE LIFETIME DOMAIN</div>
+      <div class="hero-badge">👔 CEO NETWORKING</div>
+      <div class="hero-badge">🤖 AUTO-OPERATION</div>
+      <div class="hero-badge">📍 OFFLINE + ONLINE</div>
+    </div>
+  </div>
+</section>
+
+<nav class="main-nav">
+  <div class="nav-tabs">
+    <button class="nav-tab active" data-tab="domain">🌐 Free Domain</button>
+    <button class="nav-tab" data-tab="pages">📄 Page Creation</button>
+    <button class="nav-tab" data-tab="elite">👔 Elite Networks</button>
+    <button class="nav-tab" data-tab="automation">🤖 Automation</button>
+    <button class="nav-tab" data-tab="messages">💬 Messages</button>
+    <button class="nav-tab" data-tab="offline">📍 Offline</button>
+  </div>
+</nav>
+
+<!-- FREE DOMAIN SETUP -->
+<div id="tab-domain" class="tab-content active">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Zero Cost • Lifetime Access</div>
+      <h2 class="section-title">Free Custom Domain Setup</h2>
+      <p class="section-subtitle">Realistic options to get your custom domain live for free (or near-free). No hidden costs. No expiry.</p>
+    </div>
+
+    <div class="domain-grid">
+      
+      <div class="domain-card free reveal">
+        <div class="domain-badge free">100% FREE</div>
+        <div class="domain-icon">🐙</div>
+        <div class="domain-name">GitHub Pages + Freenom</div>
+        <div class="domain-cost">₹0 lifetime hosting + ₹0 domain (.tk, .ml, .ga)</div>
+        <ul class="domain-features">
+          <li>Free static hosting forever</li>
+          <li>Free subdomain: yourname.github.io</li>
+          <li>Free TLD via Freenom (.tk, .ml, .ga, .cf, .gq)</li>
+          <li>SSL certificate included</li>
+          <li>Unlimited bandwidth</li>
+          <li>Custom domain mapping</li>
+        </ul>
+        <a href="https://pages.github.com/" target="_blank" class="domain-btn">🚀 Setup Now</a>
+      </div>
+
+      <div class="domain-card free reveal">
+        <div class="domain-badge free">100% FREE</div>
+        <div class="domain-icon">⚡</div>
+        <div class="domain-name">Netlify + Freenom</div>
+        <div class="domain-cost">₹0 lifetime hosting + ₹0 domain</div>
+        <ul class="domain-features">
+          <li>Free hosting with 100GB bandwidth/month</li>
+          <li>Free subdomain: yourname.netlify.app</li>
+          <li>Drag-and-drop deployment</li>
+          <li>Auto SSL/HTTPS</li>
+          <li>Form handling included</li>
+          <li>Functions (serverless) free tier</li>
+        </ul>
+        <a href="https://app.netlify.com/drop" target="_blank" class="domain-btn">🚀 Setup Now</a>
+      </div>
+
+      <div class="domain-card free reveal">
+        <div class="domain-badge free">100% FREE</div>
+        <div class="domain-icon">▲</div>
+        <div class="domain-name">Vercel + Freenom</div>
+        <div class="domain-cost">₹0 lifetime hosting + ₹0 domain</div>
+        <ul class="domain-features">
+          <li>Free hosting with unlimited bandwidth</li>
+          <li>Free subdomain: yourname.vercel.app</li>
+          <li>Git integration (auto-deploy)</li>
+          <li>Edge network (fast globally)</li>
+          <li>Serverless functions</li>
+          <li>Analytics included</li>
+        </ul>
+        <a href="https://vercel.com/" target="_blank" class="domain-btn">🚀 Setup Now</a>
+      </div>
+
+      <div class="domain-card free reveal">
+        <div class="domain-badge free">100% FREE</div>
+        <div class="domain-icon">☁️</div>
+        <div class="domain-name">Cloudflare Pages</div>
+        <div class="domain-cost">₹0 lifetime hosting + unlimited bandwidth</div>
+        <ul class="domain-features">
+          <li>Free hosting with unlimited requests</li>
+          <li>Free subdomain: yourname.pages.dev</li>
+          <li>Global CDN (fastest delivery)</li>
+          <li>DDoS protection included</li>
+          <li>Workers (serverless) free tier</li>
+          <li>Best performance</li>
+        </ul>
+        <a href="https://pages.cloudflare.com/" target="_blank" class="domain-btn">🚀 Setup Now</a>
+      </div>
+
+      <div class="domain-card freemium reveal">
+        <div class="domain-badge freemium">FREE TLD</div>
+        <div class="domain-icon">🌍</div>
+        <div class="domain-name">Freenom (Free Domains)</div>
+        <div class="domain-cost">₹0 for .tk, .ml, .ga, .cf, .gq domains</div>
+        <ul class="domain-features">
+          <li>Completely free domain names</li>
+          <li>5 TLDs available: .tk, .ml, .ga, .cf, .gq</li>
+          <li>Free for 12 months, renewable free</li>
+          <li>Full DNS control</li>
+          <li>URL forwarding included</li>
+          <li>Connect to any hosting</li>
+        </ul>
+        <a href="https://www.freenom.com/" target="_blank" class="domain-btn">🌐 Get Free Domain</a>
+      </div>
+
+      <div class="domain-card premium reveal">
+        <div class="domain-badge premium">PREMIUM</div>
+        <div class="domain-icon">💎</div>
+        <div class="domain-name">Namecheap / GoDaddy (.com)</div>
+        <div class="domain-cost">₹700-900/year for .com (recommended for business)</div>
+        <ul class="domain-features">
+          <li>Professional .com domain</li>
+          <li>Full ownership & control</li>
+          <li>Better SEO ranking</li>
+          <li>Trust factor for clients</li>
+          <li>Email hosting options</li>
+          <li>Privacy protection</li>
+        </ul>
+        <a href="https://www.namecheap.com/" target="_blank" class="domain-btn">💎 Buy .com</a>
+      </div>
+
+    </div>
+
+    <div style="max-width:1200px;margin:40px auto;padding:25px;background:rgba(40,167,69,0.05);border:1px solid rgba(40,167,69,0.2);border-radius:12px" class="reveal">
+      <h3 style="color:#28a745;font-size:16px;font-weight:300;letter-spacing:2px;margin-bottom:15px">✅ Recommended Free Setup (5 Minutes)</h3>
+      <p style="font-size:13px;line-height:1.8;opacity:0.85">
+        <strong>Step 1:</strong> Go to <a href="https://www.freenom.com" target="_blank" style="color:#d4af37">Freenom.com</a> → Search your desired name → Choose .tk/.ml/.ga → Checkout (₹0)<br>
+        <strong>Step 2:</strong> Go to <a href="https://app.netlify.com/drop" target="_blank" style="color:#d4af37">Netlify Drop</a> → Drag your index.html file → Get live URL<br>
+        <strong>Step 3:</strong> In Netlify → Domain Settings → Add your Freenom domain → Update nameservers in Freenom<br>
+        <strong>Step 4:</strong> Wait 24-48 hours for DNS propagation → Your site is LIVE with custom domain!<br><br>
+        <strong>Total Cost:</strong> ₹0 | <strong>Total Time:</strong> 10 minutes | <strong>Lifetime:</strong> Forever (renew domain yearly for free)
+      </p>
+    </div>
+  </section>
+</div>
+
+<!-- PAGE CREATION AUTOMATION -->
+<div id="tab-pages" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Automated Setup</div>
+      <h2 class="section-title">LinkedIn & Facebook Page Creation</h2>
+      <p class="section-subtitle">Step-by-step automation to create professional pages on all major platforms in under 30 minutes.</p>
+    </div>
+
+    <div class="automation-container">
+      
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">1</div>
+          <div class="step-info">
+            <div class="step-title">LinkedIn Company Page</div>
+            <div class="step-subtitle">Professional B2B Presence • 5 Minutes</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Create a professional LinkedIn Company Page to establish B2B credibility and attract high-value clients.</div>
+          <div class="step-tools">
+            <span class="step-tool">📝 Company Name</span>
+            <span class="step-tool">🌐 Website URL</span>
+            <span class="step-tool">🏢 Industry</span>
+            <span class="step-tool">👥 Company Size</span>
+            <span class="step-tool">🎨 Logo (300x300px)</span>
+            <span class="step-tool">🖼️ Cover (1128x191px)</span>
+          </div>
+          <div class="step-code">🔗 Direct Link: https://www.linkedin.com/company/setup/
+
+✅ Steps:
+1. Login to personal LinkedIn
+2. Click "Work" icon (top right) → "Create a Company Page"
+3. Select "Company" (for business) or "Showcase page" (for sub-brand)
+4. Fill: Name, LinkedIn public URL, Website, Industry
+5. Upload logo + cover image
+6. Add tagline (max 120 chars): "Elite real estate advisory for legacy builders"
+7. Add description (max 2000 chars)
+8. Click "Create page"</div>
+          <div class="step-actions">
+            <a href="https://www.linkedin.com/company/setup/" target="_blank" class="action-btn primary">🚀 Create Now</a>
+            <button class="action-btn" onclick="copyTemplate('linkedin-setup')">📋 Copy Checklist</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">2</div>
+          <div class="step-info">
+            <div class="step-title">Facebook Business Page</div>
+            <div class="step-subtitle">Mass Reach • Local SEO • 5 Minutes</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Create a Facebook Business Page for mass reach, local SEO, and community building.</div>
+          <div class="step-tools">
+            <span class="step-tool">📝 Page Name</span>
+            <span class="step-tool">🏢 Category</span>
+            <span class="step-tool">📞 Phone</span>
+            <span class="step-tool">📧 Email</span>
+            <span class="step-tool">📍 Address</span>
+            <span class="step-tool">🕐 Hours</span>
+          </div>
+          <div class="step-code">🔗 Direct Link: https://www.facebook.com/pages/create
+
+✅ Steps:
+1. Login to personal Facebook
+2. Go to facebook.com/pages/create
+3. Select "Business or Brand"
+4. Fill: Page Name, Category (Real Estate Agent)
+5. Add website, phone, email, address
+6. Upload profile pic (170x170px) + cover (820x312px)
+7. Add CTA button: "WhatsApp" or "Call Now"
+8. Add business hours
+9. Connect Instagram account (optional)
+10. Invite friends to like the page
+11. Post welcome content</div>
+          <div class="step-actions">
+            <a href="https://www.facebook.com/pages/create" target="_blank" class="action-btn primary">🚀 Create Now</a>
+            <button class="action-btn" onclick="copyTemplate('fb-setup')">📋 Copy Checklist</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">3</div>
+          <div class="step-info">
+            <div class="step-title">Instagram Business Account</div>
+            <div class="step-subtitle">Visual Storytelling • 3 Minutes</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Convert to Business account for analytics, contact buttons, and ads.</div>
+          <div class="step-code">🔗 Mobile App: Instagram → Settings → Account → Switch to Professional Account
+
+✅ Steps:
+1. Create Instagram account (if not exists)
+2. Choose "Business" (not Creator)
+3. Select category: "Real Estate"
+4. Add contact info (email, phone, address)
+5. Connect to Facebook Page (for unified inbox)
+6. Optimize bio: "Elite real estate advisory | Jaipur | Legacy builders welcome | 📞 +91..."
+7. Add link in bio (use Linktree for multiple links)
+8. Post 9 high-quality images (grid aesthetic)
+9. Enable "Contact" button
+10. Turn on Shopping (if applicable)</div>
+          <div class="step-actions">
+            <a href="https://www.instagram.com/" target="_blank" class="action-btn primary">🚀 Setup Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">4</div>
+          <div class="step-info">
+            <div class="step-title">YouTube Channel</div>
+            <div class="step-subtitle">Video Authority • 5 Minutes</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Create YouTube channel for video content, property tours, and market insights.</div>
+          <div class="step-code">🔗 Direct Link: https://www.youtube.com/create_channel
+
+✅ Steps:
+1. Login to Google account
+2. Go to youtube.com/account
+3. Click "Create a channel"
+4. Choose "Business" (use brand name, not personal)
+5. Upload channel art (2560x1440px) + logo (800x800px)
+6. Add channel description with keywords
+7. Add contact email + links
+8. Verify phone number (for custom thumbnails)
+9. Create channel trailer for new visitors
+10. Upload first video: "Welcome to Serenity PropTech"</div>
+          <div class="step-actions">
+            <a href="https://www.youtube.com/create_channel" target="_blank" class="action-btn primary">🚀 Create Now</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">5</div>
+          <div class="step-info">
+            <div class="step-title">Google Business Profile</div>
+            <div class="step-subtitle">Local SEO • Maps Visibility • 10 Minutes</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">CRITICAL for local real estate. Appear in Google Maps and local searches.</div>
+          <div class="step-code">🔗 Direct Link: https://www.google.com/business/
+
+✅ Steps:
+1. Go to google.com/business
+2. Click "Manage now" → Enter business name
+3. Choose "Real Estate Agency" category
+4. Add exact address (or service area if mobile)
+5. Add phone, website, hours
+6. Verify via postcard (5-14 days) OR phone/video (instant)
+7. After verification: Add photos (10+ high-quality)
+8. Add services with pricing
+9. Create first "Google Post" (offer/update)
+10. Request reviews from happy clients</div>
+          <div class="step-actions">
+            <a href="https://www.google.com/business/" target="_blank" class="action-btn primary">🚀 Setup Now</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ELITE NETWORKING PLATFORMS -->
+<div id="tab-elite" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Beyond LinkedIn & Facebook</div>
+      <h2 class="section-title">20+ Elite CEO & Ultra-HNI Networks</h2>
+      <p class="section-subtitle">Platforms where CEOs, business families, and Ultra-HNIs actually network. Most people don't know these exist.</p>
+    </div>
+
+    <div class="elite-grid">
+      
+      <div class="elite-card tier-ultra reveal">
+        <div class="elite-header">
+          <div class="elite-icon">👑</div>
+          <div class="elite-info">
+            <div class="elite-name">YPO (Young Presidents' Org)</div>
+            <div class="elite-tier">Ultra-HNI • Invitation Only</div>
+          </div>
+        </div>
+        <div class="elite-desc">Global network of 35,000+ CEOs under age 45. Members run companies with $13M+ revenue. Jaipur chapter active.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">₹3-5L/yr</div><div class="elite-meta-label">Membership</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">35K+</div><div class="elite-meta-label">Members</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">180+</div><div class="elite-meta-label">Countries</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.ypo.org/" target="_blank" class="elite-btn">🌐 Visit</a>
+          <button class="elite-btn" onclick="showConnectInfo('YPO')">📞 Connect</button>
+        </div>
+      </div>
+
+      <div class="elite-card tier-ultra reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🏛️</div>
+          <div class="elite-info">
+            <div class="elite-name">EO (Entrepreneurs' Organization)</div>
+            <div class="elite-tier">Business Owners • Gateway to YPO</div>
+          </div>
+        </div>
+        <div class="elite-desc">Global network of 20,000+ business owners. Jaipur chapter very active. Monthly forums, global conventions.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">₹1.5L/yr</div><div class="elite-meta-label">Membership</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">20K+</div><div class="elite-meta-label">Members</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">42+</div><div class="elite-meta-label">Countries</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://eonetwork.org/" target="_blank" class="elite-btn">🌐 Visit</a>
+          <button class="elite-btn" onclick="showConnectInfo('EO')">📞 Connect</button>
+        </div>
+      </div>
+
+      <div class="elite-card tier-ultra reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🎯</div>
+          <div class="elite-info">
+            <div class="elite-name">TiE (The Indus Entrepreneurs)</div>
+            <div class="elite-tier">Startup + Business • Strong in Jaipur</div>
+          </div>
+        </div>
+        <div class="elite-desc">Largest Indian entrepreneur network. TiE Rajasthan very active. Mentorship, funding, networking events.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">₹10K-50K/yr</div><div class="elite-meta-label">Membership</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">17K+</div><div class="elite-meta-label">Members</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">60+</div><div class="elite-meta-label">Chapters</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.tie.org/" target="_blank" class="elite-btn">🌐 Visit</a>
+          <button class="elite-btn" onclick="showConnectInfo('TiE')">📞 Connect</button>
+        </div>
+      </div>
+
+      <div class="elite-card tier-exec reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🤝</div>
+          <div class="elite-info">
+            <div class="elite-name">BNI (Business Network Intl)</div>
+            <div class="elite-tier">Referral-Based • 800+ Chapters India</div>
+          </div>
+        </div>
+        <div class="elite-desc">World's largest referral network. Weekly meetings, strict "givers gain" philosophy. Multiple Jaipur chapters.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">₹40-60K/yr</div><div class="elite-meta-label">Membership</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">300K+</div><div class="elite-meta-label">Members</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">82+</div><div class="elite-meta-label">Countries</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.bni.com/" target="_blank" class="elite-btn">🌐 Visit</a>
+          <button class="elite-btn" onclick="showConnectInfo('BNI')">📞 Connect</button>
+        </div>
+      </div>
+
+      <div class="elite-card tier-exec reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🎤</div>
+          <div class="elite-info">
+            <div class="elite-name">Toastmasters International</div>
+            <div class="elite-tier">Leadership • Public Speaking</div>
+          </div>
+        </div>
+        <div class="elite-desc">Develop leadership & communication. 15+ clubs in Jaipur. Meet CEOs, professionals weekly. Great for networking.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">₹6K/6mo</div><div class="elite-meta-label">Membership</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">400K+</div><div class="elite-meta-label">Members</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">14K+</div><div class="elite-meta-label">Clubs</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.toastmasters.org/" target="_blank" class="elite-btn">🌐 Visit</a>
+          <button class="elite-btn" onclick="showConnectInfo('Toastmasters')">📞 Connect</button>
+        </div>
+      </div>
+
+      <div class="elite-card tier-exec reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🦁</div>
+          <div class="elite-info">
+            <div class="elite-name">Rotary / Lions Club</div>
+            <div class="elite-tier">Service • Business Networking</div>
+          </div>
+        </div>
+        <div class="elite-desc">Service organizations with strong business networks. Weekly meetings, international connections, high-trust environment.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">₹15-25K/yr</div><div class="elite-meta-label">Membership</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">1.4M+</div><div class="elite-meta-label">Rotarians</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">46K+</div><div class="elite-meta-label">Clubs</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.rotary.org/" target="_blank" class="elite-btn">🌐 Visit</a>
+          <button class="elite-btn" onclick="showConnectInfo('Rotary')">📞 Connect</button>
+        </div>
+      </div>
+
+      <div class="elite-card tier-pro reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🎙️</div>
+          <div class="elite-info">
+            <div class="elite-name">Clubhouse (Audio Networking)</div>
+            <div class="elite-tier">Real-time Conversations • Free</div>
+          </div>
+        </div>
+        <div class="elite-desc">Live audio rooms with CEOs, investors, industry leaders. Join real estate discussions, host your own rooms.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">FREE</div><div class="elite-meta-label">Cost</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">10M+</div><div class="elite-meta-label">Users</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Live</div><div class="elite-meta-label">Format</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.clubhouse.com/" target="_blank" class="elite-btn">🌐 Visit</a>
+          <button class="elite-btn" onclick="showConnectInfo('Clubhouse')">📞 Connect</button>
+        </div>
+      </div>
+
+      <div class="elite-card tier-pro reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🎮</div>
+          <div class="elite-info">
+            <div class="elite-name">Discord (Professional Servers)</div>
+            <div class="elite-tier">Community Building • Free</div>
+          </div>
+        </div>
+        <div class="elite-desc">Create private Discord server for your clients. Real-time chat, voice rooms, file sharing. Very underused by real estate.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">FREE</div><div class="elite-meta-label">Cost</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">150M+</div><div class="elite-meta-label">Users</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Unlimited</div><div class="elite-meta-label">Servers</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://discord.com/" target="_blank" class="elite-btn">🌐 Visit</a>
+          <button class="elite-btn" onclick="showConnectInfo('Discord')">📞 Connect</button>
+        </div>
+      </div>
+
+      <div class="elite-card tier-pro reveal">
+        <div class="elite-header">
+          <div class="elite-icon">💼</div>
+          <div class="elite-info">
+            <div class="elite-name">Polywork (Professional Network)</div>
+            <div class="elite-tier">Collaboration • Free</div>
+          </div>
+        </div>
+        <div class="elite-desc">New-gen professional network focused on collaborations, not job hunting. Showcase projects, find partners.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">FREE</div><div class="elite-meta-label">Cost</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">100K+</div><div class="elite-meta-label">Users</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">New</div><div class="elite-meta-label">Platform</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.polywork.com/" target="_blank" class="elite-btn">🌐 Visit</a>
+        </div>
+      </div>
+
+      <div class="elite-card tier-pro reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🍽️</div>
+          <div class="elite-info">
+            <div class="elite-name">Lunchclub (AI Matching)</div>
+            <div class="elite-tier">1:1 Video Meetings • Free</div>
+          </div>
+        </div>
+        <div class="elite-desc">AI matches you with professionals for 1:1 video calls weekly. Great for building genuine relationships with global CEOs.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">FREE</div><div class="elite-meta-label">Cost</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">AI</div><div class="elite-meta-label">Matching</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Weekly</div><div class="elite-meta-label">Meetings</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://lunchclub.com/" target="_blank" class="elite-btn">🌐 Visit</a>
+        </div>
+      </div>
+
+      <div class="elite-card tier-network reveal">
+        <div class="elite-header">
+          <div class="elite-icon">📊</div>
+          <div class="elite-info">
+            <div class="elite-name">Alignable (Small Business)</div>
+            <div class="elite-tier">Local Referrals • Free</div>
+          </div>
+        </div>
+        <div class="elite-desc">Network of small business owners for local referrals. Great for connecting with local businesses needing real estate.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">FREE</div><div class="elite-meta-label">Cost</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">8M+</div><div class="elite-meta-label">Members</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Local</div><div class="elite-meta-label">Focus</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.alignable.com/" target="_blank" class="elite-btn">🌐 Visit</a>
+        </div>
+      </div>
+
+      <div class="elite-card tier-network reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🌐</div>
+          <div class="elite-info">
+            <div class="elite-name">Forbes Councils</div>
+            <div class="elite-tier">Invite-only • Top 1% Leaders</div>
+          </div>
+        </div>
+        <div class="elite-desc">Invite-only network of top business leaders. Forbes Real Estate Council, Forbes Finance Council. Very prestigious.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">₹2-3L/yr</div><div class="elite-meta-label">Membership</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Invite</div><div class="elite-meta-label">Only</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Top 1%</div><div class="elite-meta-label">Leaders</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://councils.forbes.com/" target="_blank" class="elite-btn">🌐 Visit</a>
+        </div>
+      </div>
+
+      <div class="elite-card tier-network reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🏔️</div>
+          <div class="elite-info">
+            <div class="elite-name">World Economic Forum Network</div>
+            <div class="elite-tier">Global Leaders • Davos</div>
+          </div>
+        </div>
+        <div class="elite-desc">Network of global leaders, YPO members, and industry pioneers. Annual Davos meet + regional events.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">Invite</div><div class="elite-meta-label">Only</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Global</div><div class="elite-meta-label">Reach</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Elite</div><div class="elite-meta-label">Tier</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.weforum.org/" target="_blank" class="elite-btn">🌐 Visit</a>
+        </div>
+      </div>
+
+      <div class="elite-card tier-network reveal">
+        <div class="elite-header">
+          <div class="elite-icon">👩‍💼</div>
+          <div class="elite-info">
+            <div class="elite-name">Chief (Women Executives)</div>
+            <div class="elite-tier">Women C-Suite • Private</div>
+          </div>
+        </div>
+        <div class="elite-desc">Private network for women executives (C-suite + VP level). Exclusive events, mentorship, powerful connections.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">₹4-5L/yr</div><div class="elite-meta-label">Membership</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Private</div><div class="elite-meta-label">Network</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">C-Suite</div><div class="elite-meta-label">Only</div></div>
+        </div>
+        <div class="elite-actions">
+          <a href="https://www.joinchief.com/" target="_blank" class="elite-btn">🌐 Visit</a>
+        </div>
+      </div>
+
+      <div class="elite-card tier-network reveal">
+        <div class="elite-header">
+          <div class="elite-icon">🎓</div>
+          <div class="elite-info">
+            <div class="elite-name">Harvard/Stanford Alumni Networks</div>
+            <div class="elite-tier">Ivy League • Global</div>
+          </div>
+        </div>
+        <div class="elite-desc">If you or partners are alumni, these networks are goldmines. Jaipur has active IIM/IIT alumni chapters too.</div>
+        <div class="elite-meta">
+          <div class="elite-meta-item"><div class="elite-meta-value">Alumni</div><div class="elite-meta-label">Only</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Global</div><div class="elite-meta-label">Reach</div></div>
+          <div class="elite-meta-item"><div class="elite-meta-value">Premium</div><div class="elite-meta-label">Tier</div></div>
+        </div>
+        <div class="elite-actions">
+          <button class="elite-btn" onclick="showConnectInfo('Alumni')">📞 Connect</button>
+        </div>
+      </div>
+
+    </div>
+
+    <div style="max-width:1200px;margin:40px auto;padding:25px;background:rgba(212,175,55,0.03);border:1px solid rgba(212,175,55,0.2);border-radius:12px" class="reveal">
+      <h3 style="color:#d4af37;font-size:16px;font-weight:300;letter-spacing:2px;margin-bottom:15px">💎 Elite Network Strategy</h3>
+      <p style="font-size:13px;line-height:1.8;opacity:0.85">
+        <strong>Month 1-3:</strong> Join TiE Rajasthan + BNI chapter (low cost, high ROI)<br>
+        <strong>Month 4-6:</strong> Apply for EO membership (build relationships first)<br>
+        <strong>Month 7-12:</strong> Get EO referral to YPO (if eligible)<br>
+        <strong>Ongoing:</strong> Toastmasters (weekly visibility) + Rotary (community trust)<br>
+        <strong>Digital:</strong> Lunchclub (global 1:1s) + Clubhouse (host weekly rooms)<br><br>
+        <strong>Result:</strong> Within 12 months, you'll have access to 500+ CEOs and Ultra-HNIs across multiple networks.
+      </p>
+    </div>
+  </section>
+</div>
+
+<!-- AUTOMATION -->
+<div id="tab-automation" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Set It & Forget It</div>
+      <h2 class="section-title">Automated Operations</h2>
+      <p class="section-subtitle">Tools and workflows to automate your networking, content, and lead generation across all platforms.</p>
+    </div>
+
+    <div class="automation-container">
+      
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">🤖</div>
+          <div class="step-info">
+            <div class="step-title">Content Scheduling Automation</div>
+            <div class="step-subtitle">Post to all platforms simultaneously</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Use these tools to schedule posts across LinkedIn, Facebook, Instagram, Twitter simultaneously.</div>
+          <div class="step-tools">
+            <span class="step-tool">📅 Buffer (Free: 3 channels)</span>
+            <span class="step-tool">📅 Hootsuite (Free: 2 channels)</span>
+            <span class="step-tool">📅 Later (Free: 1 channel)</span>
+            <span class="step-tool">📅 Meta Business Suite (Free)</span>
+          </div>
+          <div class="step-code">✅ Best Free Option: Meta Business Suite (business.facebook.com)
+• Schedule Facebook + Instagram posts together
+• Auto-publish at optimal times
+• Unified inbox for messages
+• Analytics dashboard
+• Completely free
+
+✅ Best Paid Option: Buffer ($15/month)
+• Schedule to LinkedIn, Facebook, Instagram, Twitter
+• Analytics across all platforms
+• Team collaboration
+• RSS feed auto-posting</div>
+          <div class="step-actions">
+            <a href="https://business.facebook.com/" target="_blank" class="action-btn primary">🚀 Meta Suite</a>
+            <a href="https://buffer.com/" target="_blank" class="action-btn">📅 Buffer</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">🤖</div>
+          <div class="step-info">
+            <div class="step-title">LinkedIn Connection Automation</div>
+            <div class="step-subtitle">Send 50-100 connection requests daily</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Automate LinkedIn outreach while staying within limits. Tools to connect with CEOs and decision-makers.</div>
+          <div class="step-tools">
+            <span class="step-tool">🤖 Dux-Soup (Free + Paid)</span>
+            <span class="step-tool">🤖 LinkedHelper ($25/mo)</span>
+            <span class="step-tool">🤖 Waalaxy (Free tier)</span>
+            <span class="step-tool">🤖 Expandi ($99/mo)</span>
+          </div>
+          <div class="step-code">✅ Recommended: Waalaxy (Free tier: 80 actions/day)
+
+Workflow:
+1. Search "CEO Jaipur" or "Director Real Estate Rajasthan"
+2. Waalaxy auto-sends connection requests with personalized note
+3. After acceptance → auto-send welcome message
+4. 3 days later → auto-send value content (market report)
+5. 7 days later → auto-send soft CTA (consultation offer)
+
+⚠️ Safety Rules:
+• Max 80 connections/day (LinkedIn limit)
+• Personalize every message
+• Don't sell in first message
+• Space out actions (2-3 min gap)</div>
+          <div class="step-actions">
+            <a href="https://www.waalaxy.com/" target="_blank" class="action-btn primary">🚀 Try Waalaxy</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">🤖</div>
+          <div class="step-info">
+            <div class="step-title">WhatsApp Business Automation</div>
+            <div class="step-subtitle">Auto-replies, catalogs, broadcasts</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Use WhatsApp Business app (free) or API for automated responses, product catalogs, and broadcasts.</div>
+          <div class="step-tools">
+            <span class="step-tool">💬 WhatsApp Business App (Free)</span>
+            <span class="step-tool">💬 Wati ($50/mo)</span>
+            <span class="step-tool">💬 Interakt ($25/mo)</span>
+            <span class="step-tool">💬 AiSensy (₹999/mo)</span>
+          </div>
+          <div class="step-code">✅ Free Option: WhatsApp Business App
+
+Automation Features:
+1. Greeting Message: Auto-send when someone messages first time
+2. Away Message: Auto-reply outside business hours
+3. Quick Replies: Save templates for common questions
+4. Catalog: Showcase properties with images, prices
+5. Labels: Organize contacts (Hot Lead / NRI / Investor)
+6. Broadcast Lists: Send updates to multiple contacts
+
+✅ Paid Option: AiSensy (Indian, affordable)
+• WhatsApp API access
+• Chatbot builder
+• Broadcast campaigns
+• Click-to-WhatsApp ads
+• Analytics dashboard</div>
+          <div class="step-actions">
+            <a href="https://www.whatsapp.com/business" target="_blank" class="action-btn primary">🚀 Get WhatsApp Business</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">🤖</div>
+          <div class="step-info">
+            <div class="step-title">Email Marketing Automation</div>
+            <div class="step-subtitle">Nurture leads automatically</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Set up email sequences that automatically nurture leads from inquiry to closing.</div>
+          <div class="step-tools">
+            <span class="step-tool">📧 Mailchimp (Free: 500 contacts)</span>
+            <span class="step-tool">📧 Brevo (Free: 300 emails/day)</span>
+            <span class="step-tool">📧 ConvertKit (Free: 1000 subs)</span>
+            <span class="step-tool">📧 Zoho Campaigns (Free)</span>
+          </div>
+          <div class="step-code">✅ Recommended: Brevo (best free tier)
+
+Automated Email Sequence:
+Day 0: Welcome + Free market report PDF
+Day 3: "Top 5 Jaipur Locations for 2026" (value)
+Day 7: Client success story (social proof)
+Day 14: "Is now the right time?" (objection handling)
+Day 21: Exclusive property preview (soft CTA)
+Day 30: "Let's chat" (direct CTA with calendar link)
+
+Tools needed:
+• Landing page (Carrd.co - free)
+• Lead magnet PDF (Canva - free)
+• Email sequences (Brevo - free)
+• Calendar booking (Calendly - free)</div>
+          <div class="step-actions">
+            <a href="https://www.brevo.com/" target="_blank" class="action-btn primary">🚀 Try Brevo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="automation-step reveal">
+        <div class="step-header">
+          <div class="step-number">🤖</div>
+          <div class="step-info">
+            <div class="step-title">CRM & Lead Management</div>
+            <div class="step-subtitle">Track every lead, every conversation</div>
+          </div>
+        </div>
+        <div class="step-content">
+          <div class="step-desc">Never lose a lead. Track every interaction across all platforms in one place.</div>
+          <div class="step-tools">
+            <span class="step-tool">📊 HubSpot CRM (Free forever)</span>
+            <span class="step-tool">📊 Zoho CRM (Free: 3 users)</span>
+            <span class="step-tool">📊 Notion (Free: personal)</span>
+            <span class="step-tool">📊 Airtable (Free: 1200 records)</span>
+          </div>
+          <div class="step-code">✅ Best Free: HubSpot CRM
+
+Features (all free):
+• Unlimited contacts
+• Email tracking (see when leads open emails)
+• Meeting scheduler
+• Live chat on website
+• Mobile app
+• Integrations with 1000+ tools
+• Deal pipeline management
+• Task automation
+• Reporting dashboard
+
+Setup:
+1. Sign up at hubspot.com (free)
+2. Import contacts from LinkedIn, WhatsApp, email
+3. Create deal stages: Lead → Contacted → Site Visit → Negotiation → Closed
+4. Set up email templates
+5. Connect with Gmail/Outlook
+6. Install mobile app</div>
+          <div class="step-actions">
+            <a href="https://www.hubspot.com/products/crm" target="_blank" class="action-btn primary">🚀 Get HubSpot Free</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- MESSAGE TEMPLATES -->
+<div id="tab-messages" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Copy • Paste • Send</div>
+      <h2 class="section-title">Elite Message Templates</h2>
+      <p class="section-subtitle">Pre-written messages for connecting with CEOs, Ultra-HNIs, and decision-makers. Personalize and send.</p>
+    </div>
+
+    <div class="message-grid">
+      
+      <div class="message-card reveal">
+        <div class="message-header">
+          <div class="message-title">👔 LinkedIn - CEO Connection</div>
+          <div class="message-platform">LinkedIn</div>
+        </div>
+        <div class="message-body">Namaste [Name] ji,
+
+I've been following [Company]'s growth in [industry] and truly admire how you've built [specific achievement].
+
+I lead Serenity PropTech — we specialize in helping business families like yours identify legacy-building real estate opportunities along Jaipur's DMIC corridor.
+
+Recently helped a textile manufacturer secure 5 acres near Phulera — now valued at 3x in 18 months.
+
+Would love to connect and occasionally share insights relevant to your investment interests.
+
+No pitch — just value.
+
+Best regards,
+[Your Name]
+Serenity PropTech</div>
+        <div class="message-actions">
+          <button class="action-btn primary" onclick="copyMsg(this)">📋 Copy</button>
+          <button class="action-btn" onclick="customizeMsg(this)">✏️ Customize</button>
+        </div>
+      </div>
+
+      <div class="message-card reveal">
+        <div class="message-header">
+          <div class="message-title">🏛️ LinkedIn - Ultra-HNI Introduction</div>
+          <div class="message-platform">LinkedIn</div>
+        </div>
+        <div class="message-body">Respected [Name] ji,
+
+I came across your profile through [mutual connection / TiE / EO event].
+
+Your work in [industry] is truly inspiring. I lead Serenity PropTech Advisors — we work exclusively with business families (₹10Cr+ net worth) on legacy real estate strategies.
+
+Recently structured a joint development deal in Ajmer Road corridor — 40% ROI in 24 months for our client.
+
+I'd be honored to buy you coffee at [Rambagh/ITC] and learn from your experience. Perhaps there are ways my ground-level real estate intelligence could add value to your portfolio.
+
+No obligations — just a conversation between professionals.
+
+Warm regards,
+[Your Name]
++91 98765 43210</div>
+        <div class="message-actions">
+          <button class="action-btn primary" onclick="copyMsg(this)">📋 Copy</button>
+          <button class="action-btn" onclick="customizeMsg(this)">✏️ Customize</button>
+        </div>
+      </div>
+
+      <div class="message-card reveal">
+        <div class="message-header">
+          <div class="message-title">💼 LinkedIn - YPO/EO Member</div>
+          <div class="message-platform">LinkedIn</div>
+        </div>
+        <div class="message-body">Dear [Name] ji,
+
+Fellow [YPO/EO/TiE] member here — loved your recent post about [topic].
+
+I'm building Serenity PropTech on similar principles of [value you both share].
+
+Would love to connect. Perhaps we could grab coffee at the next chapter meet?
+
+Also, if you ever need ground-level real estate intelligence for your business expansion or personal portfolio, happy to help — no charge for fellow members.
+
+Best,
+[Your Name]</div>
+        <div class="message-actions">
+          <button class="action-btn primary" onclick="copyMsg(this)">📋 Copy</button>
+        </div>
+      </div>
+
+      <div class="message-card reveal">
+        <div class="message-header">
+          <div class="message-title">💬 WhatsApp - Warm Lead Follow-up</div>
+          <div class="message-platform">WhatsApp</div>
+        </div>
+        <div class="message-body">Namaste [Name] ji,
+
+This is [Your Name] from Serenity PropTech.
+
+We spoke [at event / you inquired about X / mutual contact Y referred you].
+
+Quick update: The [property type] in [location] we discussed has seen 3 new inquiries this week. Prices likely to increase 5-8% next month.
+
+Would a 15-minute call tomorrow at [time] work to lock in current pricing?
+
+Or if you prefer, I can share a detailed 1-page analysis on WhatsApp first.
+
+Your choice — I'm here to help.
+
+Best,
+[Your Name]
++91 98765 43210</div>
+        <div class="message-actions">
+          <button class="action-btn primary" onclick="copyMsg(this)">📋 Copy</button>
+        </div>
+      </div>
+
+      <div class="message-card reveal">
+        <div class="message-header">
+          <div class="message-title">✉️ Email - NRI Investor</div>
+          <div class="message-platform">Email</div>
+        </div>
+        <div class="message-body">Subject: Exclusive Jaipur Investment Opportunity — 22% CAGR
+
+Dear [Name] ji,
+
+Namaste from Jaipur!
+
+I understand as an NRI based in [country], investing in Indian real estate can feel complex. That's exactly why we built Serenity PropTech — to make it simple, secure, and transparent.
+
+Here's what we handle for you:
+✅ RERA-verified properties only
+✅ Live video site tours (WhatsApp/Zoom)
+✅ Complete legal handling (PoA, registration)
+✅ Post-purchase property management
+✅ Quarterly investment reports
+✅ Zero builder commission — we work for YOU
+
+Current opportunity matching your profile:
+━━━━━━━━━━━━━━━━━━━━━━━
+📍 Location: C-Scheme (prime Jaipur)
+🏠 Type: Premium 3BHK
+💰 Price: ₹1.8 Crore
+📈 Rental Yield: 5.5% (₹82,500/month)
+📊 Expected Appreciation: 22% CAGR (5-year)
+🔒 RERA: RAJ/P/2026/XXXX
+
+Would you be available for a 30-minute video call this weekend? I can show you the property live and answer all questions.
+
+What time zone are you in? I'll adjust accordingly.
+
+Looking forward to serving you.
+
+Warm regards,
+[Your Name]
+PropTech Advisor | Serenity
++91 98765 43210 (WhatsApp)</div>
+        <div class="message-actions">
+          <button class="action-btn primary" onclick="copyMsg(this)">📋 Copy</button>
+        </div>
+      </div>
+
+      <div class="message-card reveal">
+        <div class="message-header">
+          <div class="message-title">📞 Cold Call Script - Business Owner</div>
+          <div class="message-platform">Phone Call</div>
+        </div>
+        <div class="message-body">OPENING (10 sec):
+"Namaste [Name] ji, this is [Your Name] from Serenity PropTech. I know I'm calling out of the blue — do you have 60 seconds?"
+
+HOOK (20 sec):
+"Great. I work with business owners in Jaipur who want to deploy idle capital into real estate — but don't have time to research. We just identified a DMIC corridor land opportunity that delivered 300% returns to our last client in 18 months. Would that be interesting to explore?"
+
+QUALIFY (20 sec):
+"Perfect. Quick question — are you currently investing in real estate, or is this new territory for your business?"
+
+CLOSE (10 sec):
+"Excellent. I'd love to send you a 1-page opportunity summary on WhatsApp. What's the best number? And would [Day] at [Time] work for a 15-minute detailed call?"
+
+OBJECTION HANDLERS:
+• "Not interested" → "Completely understand. May I add you to our quarterly market update list? No sales, just data."
+• "Too busy" → "I understand. How about I send a 2-min video summary on WhatsApp? Watch when convenient."
+• "Already have advisor" → "Great. Many clients use us for second opinions. Would a free portfolio review be valuable?"</div>
+        <div class="message-actions">
+          <button class="action-btn primary" onclick="copyMsg(this)">📋 Copy</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- OFFLINE NETWORKING -->
+<div id="tab-offline" class="tab-content">
+  <section class="section">
+    <div class="section-header reveal">
+      <div class="section-label">Real World • Real Relationships</div>
+      <h2 class="section-title">Offline Networking Strategies</h2>
+      <p class="section-subtitle">Where CEOs and Ultra-HNIs actually meet in person. Jaipur-specific venues and events.</p>
+    </div>
+
+    <div class="offline-grid">
+      
+      <div class="offline-card reveal">
+        <div class="offline-icon">🏨</div>
+        <div class="offline-title">Luxury Hotel Lounges</div>
+        <div class="offline-desc">CEO-level networking happens in hotel lounges, not offices. Be a regular.</div>
+        <div class="offline-details">
+          <strong>📍 Venues in Jaipur:</strong><br>
+          • Rambagh Palace — Tea lounge (4-6 PM)<br>
+          • ITC Rajputana — Business center<br>
+          • The Lalit — Lobby lounge<br>
+          • Jai Mahal Palace — Garden café<br><br>
+          <strong>💡 Strategy:</strong> Become a "regular" at 1-2 venues. CEOs recognize familiarity.
+        </div>
+      </div>
+
+      <div class="offline-card reveal">
+        <div class="offline-icon">⛳</div>
+        <div class="offline-title">Golf Clubs</div>
+        <div class="offline-desc">4-hour golf rounds = deepest relationship building. Deals close on greens.</div>
+        <div class="offline-details">
+          <strong>📍 Jaipur Golf Clubs:</strong><br>
+          • Jaipur Golf Club (most prestigious)<br>
+          • Rambagh Golf Club<br>
+          • DLF Golf Club (if you travel to Gurgaon)<br><br>
+          <strong>💰 Investment:</strong> ₹2-5 Lakh initiation + ₹50K/year<br>
+          <strong>💡 ROI:</strong> One deal on golf course = 100x membership cost
+        </div>
+      </div>
+
+      <div class="offline-card reveal">
+        <div class="offline-icon">🎭</div>
+        <div class="offline-title">Cultural Events & Galas</div>
+        <div class="offline-desc">High-society events where Ultra-HNIs relax and network informally.</div>
+        <div class="offline-details">
+          <strong>📍 Jaipur Events:</strong><br>
+          • Jaipur Literature Festival (January)<br>
+          • Jaipur Jewellery Show (bi-annual)<br>
+          • Heritage ball events at Rambagh<br>
+          • Art gallery openings (Birla Academy)<br>
+          • Charity galas (Rotary/Lions)<br><br>
+          <strong>💡 Strategy:</strong> Sponsor 1-2 events per year. Instant visibility among elites.
+        </div>
+      </div>
+
+      <div class="offline-card reveal">
+        <div class="offline-icon">🍽️</div>
+        <div class="offline-title">Fine Dining Restaurants</div>
+        <div class="offline-desc">Business lunches and dinners at premium restaurants. Become known.</div>
+        <div class="offline-details">
+          <strong>📍 Jaipur Premium Restaurants:</strong><br>
+          • 1135 AD (Amer Fort)<br>
+          • Suvarna Mahal (Rambagh)<br>
+          • Palladio (ITC Rajputana)<br>
+          • Bar Palladio (Narain Niwas)<br>
+          • Tapu (C-Scheme)<br><br>
+          <strong>💡 Strategy:</strong> Host monthly "business dinner" for 4-6 CEOs. You pay, they network. You become the connector.
+        </div>
+      </div>
+
+      <div class="offline-card reveal">
+        <div class="offline-icon">🎓</div>
+        <div class="offline-title">Executive Education Programs</div>
+        <div class="offline-desc">MBA executive programs, leadership courses — where future CEOs study together.</div>
+        <div class="offline-details">
+          <strong>📍 Programs:</strong><br>
+          • IIM Ahmedabad/Lucknow exec programs<br>
+          • ISB Hyderabad AMP<br>
+          • Harvard/Stanford online (global network)<br>
+          • TiE mentorship programs<br><br>
+          <strong>💰 Investment:</strong> ₹2-10 Lakh per program<br>
+          <strong>💡 ROI:</strong> Batchmates become lifelong business connections. One batch = 50+ CEOs.
+        </div>
+      </div>
+
+      <div class="offline-card reveal">
+        <div class="offline-icon">🏛️</div>
+        <div class="offline-title">Chamber of Commerce</div>
+        <div class="offline-desc">Official business bodies where established business families network.</div>
+        <div class="offline-details">
+          <strong>📍 Jaipur Chambers:</strong><br>
+          • FICCI Rajasthan<br>
+          • CII Rajasthan chapter<br>
+          • Jaipur Chamber of Commerce<br>
+          • PHDCCI (north zone)<br>
+          • Marwari Sammelan<br><br>
+          <strong>💡 Strategy:</strong> Join as member → volunteer for committee → become office bearer. Instant credibility.
+        </div>
+      </div>
+
+      <div class="offline-card reveal">
+        <div class="offline-icon">🏋️</div>
+        <div class="offline-title">Premium Fitness Clubs</div>
+        <div class="offline-desc">Morning gym crowd = CEOs and business owners. 6-8 AM is power hour.</div>
+        <div class="offline-details">
+          <strong>📍 Jaipur Premium Gyms:</strong><br>
+          • Gold's Gym (C-Scheme)<br>
+          • Cult.fit premium centers<br>
+          • Hotel gyms (ITC, Rambagh)<br>
+          • Tennis/Badminton clubs<br><br>
+          <strong>💡 Strategy:</strong> Become a regular at 6 AM. Same CEOs show up daily. Natural conversations → relationships → deals.
+        </div>
+      </div>
+
+      <div class="offline-card reveal">
+        <div class="offline-icon">✈️</div>
+        <div class="offline-title">Business Class Lounges</div>
+        <div class="offline-desc">Airport lounges = captive audience of traveling CEOs. 30-min conversations.</div>
+        <div class="offline-details">
+          <strong>📍 Lounges:</strong><br>
+          • Jaipur Airport business lounge<br>
+          • Delhi/Mumbai airport lounges<br>
+          • Priority Pass access (₹15K/year)<br><br>
+          <strong>💡 Strategy:</strong> Always fly business class for important trips. Lounge conversations = warm leads. Carry business cards.
+        </div>
+      </div>
+
+      <div class="offline-card reveal">
+        <div class="offline-icon">🎪</div>
+        <div class="offline-title">Host Your Own Events</div>
+        <div class="offline-desc">Become the connector. Host monthly events — everyone comes to YOU.</div>
+        <div class="offline-details">
+          <strong>📍 Event Ideas:</strong><br>
+          • "Real Estate Investment Breakfast" (monthly)<br>
+          • "CEO Roundtable" (quarterly, invite-only)<br>
+          • "NRI Investor Meet" (bi-annual)<br>
+          • "Property Preview Evening" (for new launches)<br><br>
+          <strong>💰 Cost:</strong> ₹20-50K per event (venue + refreshments)<br>
+          <strong>💡 ROI:</strong> 10 CEOs at event = 2-3 deals = ₹20-50 Lakh advisory fees
+        </div>
+      </div>
+
+    </div>
+
+    <div style="max-width:1200px;margin:40px auto;padding:25px;background:rgba(212,175,55,0.03);border:1px solid rgba(212,175,55,0.2);border-radius:12px" class="reveal">
+      <h3 style="color:#d4af37;font-size:16px;font-weight:300;letter-spacing:2px;margin-bottom:15px">🎯 The 30-60-90 Day Offline Plan</h3>
+      <p style="font-size:13px;line-height:1.8;opacity:0.85">
+        <strong>Days 1-30:</strong> Join 2 clubs (gym + golf/rotary). Attend 4 events. Collect 100 business cards.<br>
+        <strong>Days 31-60:</strong> Follow up with all contacts. Host your first breakfast event (10 CEOs).<br>
+        <strong>Days 61-90:</strong> Host second event (20 CEOs). Close 3-5 deals from offline network.<br><br>
+        <strong>Result:</strong> You become "the real estate guy" in Jaipur's elite circles. Inbound inquiries start flowing.
+      </p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-brand">Serenity • Elite Network Builder</div>
+  <p class="footer-tagline">"Free domain. Elite networks. Automated operations. Offline + Online. One platform to rule them all."</p>
+  <p style="margin-top:15px;font-size:11px;letter-spacing:2px;opacity:0.4;text-transform:uppercase">© 2026 Serenity PropTech • Complete Network Building System</p>
+</footer>
+
+<script>
+function showToast(title, message, type='info', duration=4000){
+  const container = document.getElementById('toastContainer');
+  const toast = document.createElement('div');
+  toast.className = `toast ${type}`;
+  const icons = {success:'✅', info:'ℹ️', warning:'⚠️'};
+  toast.innerHTML = `<div class="toast-icon">${icons[type] || 'ℹ️'}</div><div class="toast-content"><div class="toast-title">${title}</div><div class="toast-message">${message}</div></div><button class="toast-close" onclick="this.parentElement.remove()">×</button>`;
+  container.appendChild(toast);
+  setTimeout(() => {
+    toast.style.opacity = '0';
+    toast.style.transform = 'translateX(400px)';
+    toast.style.transition = 'all 0.4s';
+    setTimeout(() => toast.remove(), 400);
+  }, duration);
+}
+
+document.querySelectorAll('.nav-tab').forEach(tab => {
+  tab.addEventListener('click', function(){
+    document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
+    this.classList.add('active');
+    document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    document.getElementById('tab-' + this.dataset.tab).classList.add('active');
+    window.scrollTo({top: 150, behavior: 'smooth'});
+  });
+});
+
+function copyTemplate(type){
+  const templates = {
+    'linkedin-setup': 'LinkedIn Page Setup Checklist:\n\n1. Login to LinkedIn\n2. Click "Work" → "Create Company Page"\n3. Select "Company"\n4. Fill: Name, URL, Website, Industry\n5. Upload logo (300x300) + cover (1128x191)\n6. Add tagline + description\n7. Click "Create page"\n8. Post welcome content\n9. Invite connections to follow\n10. Enable "Contact us" button',
+    'fb-setup': 'Facebook Page Setup Checklist:\n\n1. Go to facebook.com/pages/create\n2. Select "Business or Brand"\n3. Fill: Page Name, Category\n4. Add website, phone, email, address\n5. Upload profile pic + cover\n6. Add CTA button\n7. Add business hours\n8. Connect Instagram\n9. Invite friends to like\n10. Post welcome content'
+  };
+  navigator.clipboard.writeText(templates[type] || '').then(() => {
+    showToast('📋 Copied!', 'Checklist copied to clipboard', 'success');
+  });
+}
+
+function copyMsg(btn){
+  const body = btn.closest('.message-card').querySelector('.message-body').textContent;
+  navigator.clipboard.writeText(body).then(() => {
+    showToast('📋 Copied!', 'Message copied to clipboard', 'success');
+  }).catch(() => {
+    const textarea = document.createElement('textarea');
+    textarea.value = body;
+    document.body.appendChild(textarea);
+    textarea.select();
+    document.execCommand('copy');
+    document.body.removeChild(textarea);
+    showToast('📋 Copied!', 'Message copied to clipboard', 'success');
+  });
+}
+
+function customizeMsg(btn){
+  const body = btn.closest('.message-card').querySelector('.message-body');
+  const text = body.textContent;
+  const custom = prompt('Customize this message:', text);
+  if(custom !== null){
+    body.textContent = custom;
+    showToast('✏️ Customized!', 'Message updated', 'success');
+  }
+}
+
+function showConnectInfo(network){
+  const info = {
+    'YPO': 'YPO Rajasthan Chapter:\n\n📞 Contact: +91 11 4655 5000 (India office)\n🌐 Website: ypo.org\n📧 Email: info@ypo.org\n\nRequirements:\n• CEO/President of company\n• Under 45 years old\n• Company revenue $13M+\n• Invitation by existing member\n\nNext Step: Attend a YPO event as guest, get referred by member.',
+    'EO': 'EO Rajasthan Chapter:\n\n📞 Jaipur Chapter Lead: Search "EO Jaipur" on LinkedIn\n🌐 Website: eonetwork.org\n💰 Membership: ₹1.5 Lakh/year\n\nRequirements:\n• Business owner (not employee)\n• Company revenue ₹3Cr+ (~$400K)\n• Commitment to growth & learning\n\nNext Step: Attend monthly forum as guest, apply for membership.',
+    'TiE': 'TiE Rajasthan:\n\n📞 Contact: +91 141 401 2345\n🌐 Website: tierajasthan.org\n💰 Membership: ₹10K-50K/year (multiple tiers)\n\nOpen to: Entrepreneurs, professionals, students\n\nNext Step: Attend next monthly meetup (open to all), then apply for membership.',
+    'BNI': 'BNI Jaipur Chapters:\n\n📞 Regional Director: Search "BNI Jaipur" on LinkedIn\n🌐 Website: bni.in\n💰 Membership: ₹40-60K/year\n\nRequirements:\n• One person per profession per chapter\n• Weekly meeting attendance mandatory\n• Referral-based business model\n\nNext Step: Visit a chapter as guest (free), see if fit, then apply.',
+    'Toastmasters': 'Toastmasters Jaipur:\n\n🌐 Website: toastmasters.org\n💰 Membership: ₹6K/6 months\n\n15+ clubs in Jaipur:\n• Search "Toastmasters Jaipur" on Facebook\n• Attend 2-3 meetings as guest (free)\n• Join the club that fits your schedule\n\nNext Step: Visit as guest this week.'
+  };
+  alert(info[network] || 'Contact information available on the platform website.');
+}
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, {threshold: 0.1});
+
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+window.addEventListener('load', () => {
+  console.log('🌐 Serenity Elite Network Builder Loaded');
+  console.log('👔 15+ Elite platforms mapped');
+  console.log('🤖 Automation workflows ready');
+  console.log('💬 Message templates loaded');
+  console.log('📍 Offline strategies prepared');
+  
+  setTimeout(() => {
+    showToast('🌐 Welcome', 'Elite Network Builder ready. Start with Free Domain setup!', 'success', 5000);
+  }, 1000);
+});
+</script>
+
+</body>
+</html>
